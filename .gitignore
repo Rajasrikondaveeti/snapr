@@ -1,0 +1,20 @@
+# Environment
+.env
+
+# Models
+*.pth
+*.bin
+
+# Vector DB
+*.sqlite3
+products_vectorstore/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
